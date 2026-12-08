@@ -1,0 +1,9 @@
+- {slug: primeiros-passos, titulo: Primeiros passos, desc: "Acesso à plataforma, login e configuração inicial da sua conta."}
+- {slug: contatos-crm, titulo: Contatos e CRM, desc: "Contatos, campos personalizados, tags, importação e listas."}
+- {slug: conversas, titulo: Conversas e WhatsApp, desc: "WhatsApp, Instagram, Facebook e chat do site em uma caixa de entrada."}
+- {slug: email, titulo: E-mail e entregabilidade, desc: "Domínio de envio, SPF, DKIM, DMARC e campanhas de e-mail."}
+- {slug: automacoes, titulo: Automações e Workflows, desc: "Gatilhos, condições e ações para automatizar seu atendimento."}
+- {slug: funis-vendas, titulo: Funis e vendas, desc: "Pipelines, oportunidades, agendamentos e pagamentos."}
+- {slug: ia, titulo: Inteligência Artificial, desc: "Agentes de IA, treinamento e atendimento automático."}
+- {slug: dominios-sites, titulo: Domínios, formulários e sites, desc: "Domínios próprios, formulários e páginas."}
+- {slug: suporte, titulo: Suporte, desc: "Como falar com a equipe Nexalo e abrir chamados."}
