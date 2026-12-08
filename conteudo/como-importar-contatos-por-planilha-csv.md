@@ -3,23 +3,32 @@ titulo: "Como importar contatos por planilha CSV"
 categoria: contatos-crm
 descricao: "Prepare seu arquivo CSV e traga leads ou clientes para o CRM da subconta sem perder dados."
 atualizado: 2026-12-08
-rascunho: true
 ---
 
-Importar contatos via CSV permite atualizar bases existentes ou cadastrar novos leads na subconta de forma rápida.
+Importar contatos via CSV permite migrar uma base de planilhas, sistemas antigos ou campanhas externas para o CRM da sua subconta.
 
-## Antes de importar a planilha
+## Passo 1: prepare a planilha
 
-* Salve o arquivo no formato **CSV** (separado por vírgula ou ponto e vírgula, conforme o padrão do seu editor de planilhas) [REVISAR].
-* Mantenha uma coluna clara para o identificador principal do contato, como e-mail ou telefone com código do país e DDD.
-* Revise nomes, acentos e campos de data para evitar falhas de formatação.
+* Abra a planilha no Excel, Google Sheets ou LibreOffice. A **primeira linha** deve ter os nomes das colunas.
+* Colunas recomendadas: **Nome**, **Sobrenome**, **E-mail**, **Telefone**, **Tags** e **Empresa**.
+* Cada contato precisa ter **pelo menos e-mail ou telefone** preenchido.
+* Escreva o telefone completo, com código do país e DDD (exemplo: +5511999999999).
+* Salve o arquivo em **CSV (UTF-8)** para não perder acentos.
 
-## Passo a passo da importação
+## Passo 2: importe o arquivo
 
-1. Acesse a área de contatos no menu lateral da sua subconta na Nexalo [REVISAR].
-2. Inicie uma nova importação de contatos e selecione o arquivo CSV no seu computador [REVISAR].
-3. Associe cada coluna da planilha aos campos correspondentes do CRM, como nome, telefone, e-mail ou campos personalizados.
-4. Defina como o sistema deve tratar registros duplicados, caso o contato já exista na base [REVISAR].
-5. Confirme e conclua a importação, acompanhando o resumo de registros processados.
+1. No menu lateral da sua subconta, abra **Contatos** e escolha a opção de **importar contatos**.
+2. Arraste o arquivo CSV ou selecione-o no computador.
+3. Confira o mapeamento: cada coluna da planilha deve corresponder ao campo certo do CRM (nome, e-mail, telefone ou campo personalizado).
+4. Escolha uma **tag** para identificar esta importação (exemplo: Importação dezembro). Ela facilita encontrar os contatos depois.
+5. Confirme a importação e acompanhe o resumo de registros processados.
+
+## Passo 3: contatos duplicados
+
+O sistema identifica duplicados pelo e-mail ou telefone. Você pode:
+
+* **Pular:** mantém o contato que já existe e ignora o da planilha.
+* **Sobrescrever:** atualiza o contato existente com os dados novos.
+* **Criar novo:** cria outro registro mesmo sendo duplicado (não recomendado).
 
 Em caso de erro no arquivo ou dúvida no mapeamento das colunas, fale com **suporte@nexalo.com.br**.

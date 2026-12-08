@@ -3,7 +3,6 @@ titulo: "Como criar e usar tags e campos personalizados"
 categoria: contatos-crm
 descricao: "Organize contatos na subconta com tags para segmentação e campos personalizados para dados específicos."
 atualizado: 2026-12-08
-rascunho: true
 ---
 
 Tags e campos personalizados ajudam a segmentar clientes e registrar informações do negócio de cada empresa na subconta.
@@ -15,9 +14,9 @@ Tags e campos personalizados ajudam a segmentar clientes e registrar informaçõ
 
 ## Como criar e aplicar na prática
 
-1. Acesse as configurações de contatos ou da subconta na Nexalo [REVISAR].
-2. Crie os campos personalizados necessários escolhendo o tipo de dado adequado, como texto, número, data ou seleção [REVISAR].
-3. Crie ou aplique tags diretamente no perfil de um contato ou durante ações em lote e fluxos de automação [REVISAR].
+1. Acesse as configurações de contatos ou da subconta na Nexalo.
+2. Crie os campos personalizados necessários escolhendo o tipo de dado adequado, como texto, número, data ou seleção.
+3. Crie ou aplique tags diretamente no perfil de um contato ou durante ações em lote e fluxos de automação.
 4. Utilize tags e campos personalizados para filtrar listas, segmentar envios e direcionar regras em workflows.
 
 Se precisar de orientação sobre a estrutura de dados da sua subconta, escreva para **suporte@nexalo.com.br**.

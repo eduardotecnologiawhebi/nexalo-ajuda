@@ -3,23 +3,37 @@ titulo: "Como criar um workflow simples de automação: gatilho, condição e a�
 categoria: automacoes
 descricao: "Monte seu primeiro workflow na Nexalo combinando um gatilho, uma condição e uma ação automática."
 atualizado: 2026-12-08
-rascunho: true
 ---
 
-Um workflow automatiza tarefas repetitivas da subconta a partir de um evento inicial (**gatilho**), uma verificação (**condição**) e uma execução (**ação**).
+Um workflow automatiza tarefas repetitivas da subconta e funciona 24 horas por dia, sem intervenção da equipe. Ele é montado em um editor visual, a partir de um evento inicial (**gatilho**), uma verificação (**condição**) e uma execução (**ação**).
 
-## Estrutura básica do fluxo
+## Estrutura básica
 
-* **Gatilho:** o evento que inicia o workflow, como o envio de um formulário ou a adição de uma tag.
-* **Condição:** a regra que avalia dados do contato ou do contexto antes de avançar.
-* **Ação:** o que o sistema executa quando a condição é atendida, como enviar mensagem, atualizar campo ou notificar a equipe.
+**1. Gatilho:** o evento que inicia o fluxo. Exemplos comuns:
 
-## Passo a passo para criar o workflow
+* Formulário enviado, quando um lead preenche um formulário do site.
+* Etapa do funil alterada, quando uma oportunidade avança de fase.
+* Mensagem recebida, quando o cliente escreve pelo WhatsApp ou outro canal.
+* Status de agendamento, quando uma reunião é confirmada ou cancelada.
+* Tag adicionada a um contato.
 
-1. Acesse a área de automações ou workflows da sua subconta na Nexalo e crie um novo fluxo [REVISAR].
-2. Escolha e configure o **gatilho** que colocará os contatos no workflow [REVISAR].
-3. Adicione uma etapa de **condição** para separar os contatos conforme os critérios desejados [REVISAR].
-4. Configure a **ação** a ser executada no caminho que atender à condição (e, se necessário, defina um caminho alternativo) [REVISAR].
-5. Revise o fluxo, ative o workflow e faça um teste com um contato de exemplo antes de usar em produção [REVISAR].
+**2. Condição:** cria caminhos diferentes conforme uma regra. Exemplos:
+
+* O contato tem a tag "Qualificado"? Se sim, envie a mensagem de agendamento. Se não, envie um e-mail de nutrição.
+* Está fora do horário comercial? Se sim, responda com o assistente de IA. Se não, avise o vendedor responsável.
+
+**3. Ação:** o que o sistema executa. Exemplos:
+
+* Enviar mensagem por WhatsApp, e-mail ou SMS.
+* Adicionar ou remover tags, mover o contato de etapa no funil, atribuir um responsável.
+* Notificar a equipe ou enviar dados para outro sistema.
+
+## Passo a passo
+
+1. No menu da subconta, abra **Automação** (Workflows) e crie um novo fluxo.
+2. Escolha o **gatilho** que colocará os contatos no workflow.
+3. Adicione uma **condição** para separar os contatos conforme os critérios desejados.
+4. Configure a **ação** de cada caminho.
+5. Revise, **ative o workflow** e teste com um contato de exemplo antes de usar com clientes reais.
 
 Para dúvidas sobre regras de automação na sua subconta, fale com **suporte@nexalo.com.br**.
