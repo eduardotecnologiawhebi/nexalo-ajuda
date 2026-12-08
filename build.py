@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Gera o site estático em _site/ a partir de conteudo/*.md e categorias.yml."""
-import html, json, re, shutil
+import html, json, re, shutil, sys
 from pathlib import Path
 import markdown, yaml
 
@@ -22,6 +22,8 @@ for f in sorted((R / "conteudo").glob("*.md")):
     if not mt:
         raise SystemExit(f"{f.name}: sem front matter")
     fm, body = yaml.safe_load(mt.group(1)), mt.group(2)
+    if fm.get("rascunho") and "--rascunhos" not in sys.argv:
+        continue
     for k in ("titulo", "categoria", "descricao"):
         if not fm.get(k):
             raise SystemExit(f"{f.name}: falta '{k}'")
