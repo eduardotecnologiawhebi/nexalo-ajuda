@@ -3,9 +3,9 @@
 :root{--ink:#050b16;--cyan:#00d9e5;--indigo:#5145cd;--bg:#f6f8fb;--mut:#4b5565;--line:#e2e7ef}
 *{box-sizing:border-box}body{margin:0;font:16px/1.6 Manrope,"Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--bg)}
 a{color:var(--indigo)}.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.top{background:#fff;border-bottom:1px solid var(--line)}.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:12px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font-weight:700}.brand img{height:auto}
-.top nav{display:flex;align-items:center;gap:18px;font-size:.95rem}.top nav a{text-decoration:none;color:var(--ink)}
+.top{background:var(--ink);border-bottom:1px solid #1d2740}.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:12px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;font-weight:700}.brand img{height:auto}
+.top nav{display:flex;align-items:center;gap:18px;font-size:.95rem}.top nav a{text-decoration:none;color:#e2e8f0}
 .btn{background:var(--indigo);color:#fff!important;padding:9px 16px;border-radius:8px;font-weight:600}
 .hero{background:linear-gradient(135deg,#050b16,#1a1650);color:#fff;padding:64px 0 72px;text-align:center}
 .hero h1{font-size:clamp(1.8rem,4vw,2.8rem);margin:.2em 0;line-height:1.15}.hero p{color:#cbd5e1;margin:.3em 0}.kick{color:var(--cyan)!important;font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:.08em}
