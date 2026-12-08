@@ -5,6 +5,8 @@ from pathlib import Path
 import markdown, yaml
 
 R = Path(__file__).parent
+import hashlib
+VER = hashlib.md5(b''.join(p.read_bytes() for p in sorted((R/'assets').glob('*.[cj]s*')))).hexdigest()[:8]
 OUT = R / "_site"
 BASE = "https://ajuda.nexalo.com.br"
 E = html.escape
@@ -40,12 +42,12 @@ def page(title, desc, path, main, busca=False):
 <title>{E(title)}</title><meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{canon}"><link rel="icon" href="/assets/img/favicon.ico">
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{canon}"><meta property="og:type" content="website">
-<link rel="stylesheet" href="/assets/ajuda.css"></head><body>
+<link rel="stylesheet" href="/assets/ajuda.css?v={VER}"></head><body>
 <header class="top"><div class="wrap"><a href="/" class="brand"><img src="/assets/img/nexalo-horizontal.png" width="140" height="33" alt="Nexalo"><span>Central de Ajuda</span></a>
 <nav><a href="https://www.nexalo.com.br">Site Nexalo</a><a class="btn" href="https://app.nexalo.com.br">Acessar plataforma</a></nav></div></header>
 {main}
 <footer><div class="wrap"><p>Precisa de mais ajuda? Escreva para <a href="mailto:suporte@nexalo.com.br">suporte@nexalo.com.br</a></p><p class="small">© Nexalo · <a href="https://www.nexalo.com.br">nexalo.com.br</a></p></div></footer>
-<script src="/assets/busca.js" defer></script></body></html>"""
+<script src="/assets/busca.js?v={VER}" defer></script></body></html>"""
 
 def card(a):
     return (f'<a class="art" href="/{a["slug"]}/"><b>{E(a["titulo"])}</b><span>{E(a["descricao"])}</span>'
